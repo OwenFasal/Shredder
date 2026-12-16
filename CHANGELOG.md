@@ -6,6 +6,27 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.4 (16 December 2026)
+
+### Bugs fixed
+- **Only one video showed as "Video" while several were rendering.** With parallel renders,
+  the queue now shows every video that is being made, and starting a new one no longer
+  resets the others to "Next: Video".
+- **"Time left" jumped around.** It is now based on how fast videos are actually finishing,
+  divided across the parallel renders, and the display is smoothed so it stays steady.
+  "Done about" matches it. The Pipeline and Dashboard cards use the same estimate.
+
+### New
+- **Progress bar for each video:** every rendering video in the queue gets a thin orange bar
+  next to "Video" that fills as the video is made.
+- **Rendering N videos:** with parallel renders, the live run card lists every video being
+  made, each with its own bar.
+- **Computer usage panel** on the Pipeline screen, between the live run and the queue:
+  **CPU**, **GPU**, **RAM** and **SSD**. Each shows the current use, how much The Shredder is
+  using, and a one-minute trend. GPU shows "—" if your computer doesn't report it.
+
+---
+
 ## 1.0.3 (16 December 2026)
 
 ### Faster videos
