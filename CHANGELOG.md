@@ -6,6 +6,17 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.7 (16 December 2026)
+
+### Bugs fixed
+- **Amazon could not be chosen in first-time setup on Windows.** The store list greyed out
+  Amazon when the app reported its Amazon module as not working on that computer. Amazon
+  is built into every copy of The Shredder, so that report no longer blocks you: Amazon can
+  always be chosen when your licence includes it. If the module reports a problem, setup
+  shows a short note and **Health** has the details after setup.
+
+---
+
 ## 1.0.6 (16 December 2026)
 
 ### New
