@@ -103,6 +103,7 @@ settings, videos and ledgers are kept.
 
 ## Learn more
 
+- **[What's new](CHANGELOG.md)**: what each version fixed, added and changed.
 - **[User guide](GUIDE.md)**: install, licence, setup, channels, the pipeline, automation,
   backups, updates, troubleshooting and FAQ.
 - **In the app:** open **Help** (Cmd+/ on Mac, Ctrl+/ on Windows) for answers and keyboard

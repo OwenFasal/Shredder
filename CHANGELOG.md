@@ -1,0 +1,64 @@
+# What's new in The Shredder
+
+Every version, newest first: what was fixed, what was added and what changed.
+The app updates itself: when a new version is out, it asks
+**"Would you like to update to the latest version?"**
+
+---
+
+## 1.0.2 (16 December 2026)
+
+### Bugs fixed
+- **Every video failed with "ffmpeg exited with code 251".** The video maker built into the
+  app could not download the product photos from Amazon, because it could not find the list of
+  trusted website certificates on your computer. It now uses the certificate list that ships
+  with the app. Security checks stay switched on.
+- Products that failed for this reason were never lost: they stayed in the queue and render
+  again after the update when you press **Start**.
+
+### Improvements
+- When a video fails, the log now says **why** (for example "Input/output error") instead of
+  only an error code.
+
+---
+
+## 1.0.1 (16 December 2026)
+
+### Bugs fixed
+- **Channels showed "No company" and Publish said "No active platform".** Ticking a channel
+  on a company's page needed a separate **Save channels** button that could be hidden under
+  the log panel. Ticks now save immediately.
+- **First-time setup did not link your channel to your company.** It now does, so uploads
+  have somewhere to go straight away.
+
+### New
+- **Company picker on every channel** (Companies → Channels): link or unlink companies right
+  from the channel's row.
+- **Add YouTube channel asks which companies it is for**, with all active companies ticked by
+  default.
+- **Amazon "I am human" check:** when Amazon shows its checkpoint page, the job now pauses
+  and asks you to tick the box in the Chrome window, then carries on with the same product.
+  Nothing is skipped or marked as failed. The app never ticks it for you. Scheduled runs that
+  nobody is watching stop with a clear message.
+
+---
+
+## 1.0.0 (16 December 2026): first release of the new app
+
+A complete rebuild of The Shredder as a modern desktop app for Mac (Apple Silicon) and Windows.
+
+### New
+- **New design:** dashboard, pipeline, library, publish, activity, companies, automation,
+  settings, health, backups and help, all in one window.
+- **Channels:** add, edit and remove YouTube channels for each company, each with its own
+  daily limit and Chrome profile.
+- **YouTube daily upload limit raised to 95** per channel (the maximum), from 50.
+- **Sign in with Chrome:** a **Sign in…** button opens Chrome so you can sign in to YouTube
+  and Amazon yourself. Close Chrome and the sign-in stays saved.
+- **Automatic updates:** the app checks for new versions and asks before installing them.
+  **Settings → Check for updates** checks by hand.
+
+### Notes
+- Installers are not yet signed by Apple or Microsoft. On Mac, right-click the app and choose
+  **Open** the first time. On Windows, choose **More info → Run anyway**.
+- The Mac version needs macOS 27 or newer.
