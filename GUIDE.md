@@ -38,6 +38,9 @@ No technical knowledge needed.</p>
 
 The Shredder is a video studio that runs on your computer.
 
+> **The Shredder works with Amazon and YouTube.** Amazon is the only marketplace, and videos are
+> uploaded only to YouTube (as many YouTube channels as you like).
+
 - A **company** is a marketplace you make videos for, such as Amazon. Your licence decides which
   companies you can use.
 - A **channel** is a YouTube channel that publishes those videos.

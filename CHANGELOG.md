@@ -6,6 +6,45 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.3 (16 December 2026)
+
+### Faster videos
+- **Each video renders several times faster** (about 5–10× in testing) and looks exactly the
+  same. The blurred background and centred photo of every slide used to be redrawn for every
+  frame of the video; now each slide is built once. Product photos are downloaded once
+  before the render (3 tries) instead of during it.
+- **Several videos at once:** the video step can now make several videos at the same time.
+  **Settings → Performance → Parallel renders**: *Auto* picks a safe number for your
+  computer, or choose 1–8 (1 = one at a time, as before).
+- **Mac hardware encoding (VideoToolbox)** is now on by default on Apple Silicon Macs that
+  have not chosen a setting yet.
+- **Stage timing:** at the end of every run the log shows how long each step took, for
+  example `⏱ Stage timing: … Video 215 × 35.1 s`.
+
+### New
+- **Settings → Performance:** shows your computer's CPU, GPU, memory and free disk space,
+  what The Shredder recommends and the minimum it needs, and lets you choose how many CPU
+  cores and how much memory it may use. The memory limit works by limiting how many videos
+  render at the same time.
+- **Keeps running in the background:**
+  - **Mac:** *Quit* from the Dock, Cmd+Q or closing the window hides The Shredder. Jobs keep
+    running and the Dock icon goes away. Use the menu bar icon at the top of the screen:
+    **Open Dashboard** or **Quit The Shredder completely**.
+  - **Windows:** the system tray does the same.
+  - Logging out, restarting and shutting down still close it properly, and updates still
+    restart it.
+
+### Changed
+- **The Shredder now works only with Amazon and YouTube.** Other upload sites (Bitchute,
+  Bunny, Dailymotion, Instagram, Odysee, Rumble, TikTok, Twitter) and other marketplaces are
+  hidden and can't be switched on. Their old settings are kept, not deleted.
+
+### Notes
+- **Quit The Shredder completely** from the menu bar stops running jobs straight away,
+  without asking first.
+
+---
+
 ## 1.0.2 (16 December 2026)
 
 ### Bugs fixed
