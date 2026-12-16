@@ -323,6 +323,13 @@ The Shredder uploads from the company's finished videos, within today's limits.
 **Override today's limit** uploads up to the stock, ignoring the daily limit and the
 one-per-channel rule. Use it only when you are sure the channel can take more today.
 
+**Upload channels at the same time** (off by default) opens one Chrome per channel, so a company
+with two channels finishes in about half the time. Each channel needs its own Chrome profile
+(**Companies › Channels**): channels that share a profile upload one after another, and the
+dialog warns you when that is the case. Each channel's lines in the log start with its name,
+questions say which channel they are about, and a problem on one channel (wrong channel signed
+in, daily limit reached) stops only that channel. **Stop** and **Pause** act on all of them.
+
 ---
 
 ## 11. Automation: let it run every day

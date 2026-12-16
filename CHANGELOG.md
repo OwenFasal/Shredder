@@ -6,6 +6,34 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.6 (16 December 2026)
+
+### New
+- **Upload channels at the same time** (an option in the **Upload videos** panel, off by
+  default). Each YouTube channel uploads in its own Chrome window at the same time, so two
+  channels upload about twice as fast.
+  - Each channel needs its own Chrome profile (**Companies → Channels**, then **Sign in…** on
+    the channel's row). Channels that share a profile still upload one after another, and
+    the panel warns you about it.
+  - Videos are shared out safely: a video is never uploaded twice, each channel keeps its own
+    daily limit, and a folder moves to *completed* only once.
+  - If one channel has a problem (a crash, YouTube's daily limit, a question you cancel),
+    only that channel stops and the others keep going. **Stop** stops them all; **Pause**
+    pauses them all between videos.
+  - Live uploads shows one row per channel, and log lines start with the channel name, for
+    example `[@SkyloxTransit]`.
+
+### Bugs fixed
+- **Uploads stopped with "YouTube language detected: 'en-GB' — must be EN".** The upload
+  checks that YouTube is in English, because it finds buttons such as "Next" and "Publish"
+  by their English names. It only accepted English (US). A Chrome profile signed in for the
+  first time follows your Google account's language, which can be English (UK). Every
+  English variant (en-GB, en-US and others) is now accepted, since those buttons are named
+  the same. If YouTube is in another language, The Shredder first switches it to English by
+  itself and only asks you if that doesn't work.
+
+---
+
 ## 1.0.5 (16 December 2026)
 
 ### New
