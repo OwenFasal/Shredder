@@ -6,6 +6,30 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.5 (16 December 2026)
+
+### New
+- **Multi-Shred** (Settings → Performance → **Enable Multi-Shred**). It is **off by default**
+  because it uses a lot more CPU, memory and power. When it is on:
+  - **AI review** runs for up to 4 products at once. If the AI service says "too many
+    requests", The Shredder waits and tries again automatically.
+  - **Voice** is made for up to 4 products at once on Mac. On Windows it stays one at a time.
+  - **Mixed encoding:** up to 2 videos use the Mac's video encoder chip (VideoToolbox) while
+    the other videos are encoded on the CPU at the same time. Before, every video queued
+    for the same encoder chip and the CPU sat mostly idle. The log shows which encoder each
+    video used, and the timing line shows the split, for example
+    "10 at a time: 2 VideoToolbox + 8 CPU".
+  - **Auto** chooses more parallel videos when Multi-Shred is on (9 on an 18-core Mac).
+  - Image collection stays one product at a time, because it uses your signed-in Chrome
+    window for Amazon.
+
+### Changed
+- **Parallel renders** now goes up to **10** (was 8).
+- The queue and the live run show every product being worked on at the same time, in every
+  step, not only in the video step.
+
+---
+
 ## 1.0.4 (16 December 2026)
 
 ### Bugs fixed

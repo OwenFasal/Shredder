@@ -170,6 +170,7 @@ Open **Settings** to change how The Shredder works. The main sections are:
 | **Brand & assets** | Your music, thumbnail and overlay files. |
 | **Automation** | Schedule times (also on the Automation screen). |
 | **Prohibited words** | Words that must never appear in a video. Products that contain them are blocked. |
+| **Performance** | What your computer has, how much of it rendering may use, and **Multi-Shred**. |
 | **Backups** | Backup options (also on the Backups screen). |
 | **Appearance** | Light or dark theme. |
 | **Data folder** | Where your data is kept. |
@@ -178,6 +179,14 @@ Open **Settings** to change how The Shredder works. The main sections are:
 **About your API keys.** When you paste an API key it is stored in your computer's secure store
 (Keychain on Mac, Credential Manager on Windows). The Shredder never shows it again and never puts
 it in logs or error reports. To change a key, paste the new one over it.
+
+**Multi-Shred (Settings → Performance).** Turn on **Enable Multi-Shred** to shred several products
+at once: up to 4 AI reviews and 4 voice-overs at a time (Windows voices still one at a time), and
+more videos at a time, with up to 2 on the Mac's video encoder (VideoToolbox) and the rest encoded
+on the CPU at the same time. Images are still collected one product at a time, because they use
+your one Chrome window. Big batches finish much faster, but your computer works a lot harder: fans,
+heat, memory and battery use all go up, so it is off by default and best used on a Mac that is
+plugged in. **Parallel renders** (1 to 10, or Auto) still sets how many videos are made at once.
 
 ---
 
