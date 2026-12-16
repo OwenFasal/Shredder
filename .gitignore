@@ -1,0 +1,18 @@
+# This repository holds only the README, the user guide and their images.
+# Installers are attached to GitHub Releases, never committed.
+*.dmg
+*.exe
+*.msi
+*.app.tar.gz
+*.sig
+latest.json
+release/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+.idea/
+.vscode/
