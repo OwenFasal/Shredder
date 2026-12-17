@@ -6,6 +6,43 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.8 (16 December 2026)
+
+### New
+- **Plans: Free trial, Basic and Pro.** The Shredder now follows the plan on your licence:
+
+  | | Free trial | Basic | Pro |
+  |---|---|---|---|
+  | YouTube channels | 1 | 1 | 2 |
+  | Videos per day | up to 49 | up to 95 | up to 95 per channel |
+  | Multi-Shred | — | — | ✓ |
+  | CPU cores and memory | up to 50% | up to 50% | all |
+  | Parallel renders | half of recommended | half of recommended | up to 10 |
+  | Upload channels at the same time | — | — | ✓ |
+
+  - Licences from the earlier VIP plan get everything in Pro.
+  - Settings shows your plan, and for the free trial the days left. Features your plan doesn't
+    include show a **Pro** badge with an **Upgrade** link.
+  - Nothing in your settings is deleted. If your plan allows fewer channels than you've set up,
+    the first ones in your list keep uploading and the app tells you which ones are paused.
+- **Community** section in the sidebar, under App: **Website** opens wizzrev.com, and
+  **Discord** shows your personal 16-character code and opens The Shredder Discord. Paste the
+  code in **#verify** to get your plan's role (Trial Plan, Basic Plan or Pro Plan).
+
+### Bugs fixed
+- **Uploads stopped with "Failed to switch channel: Timed out … waiting for clickable".**
+  Before uploading, The Shredder opens YouTube's channel list and clicks the channel by its
+  exact name. This failed when the name in The Shredder differed even slightly from YouTube's
+  display name, and on accounts with only one channel, which YouTube may not list.
+  - The channel name now matches regardless of capitals, extra spaces or an @ in front.
+  - If the channel still isn't in YouTube's list, The Shredder skips the switch and opens the
+    channel's YouTube Studio page instead. Uploads only start when the channel ID there
+    matches the channel's **Studio link** (Companies → Channels), so a video can never go to
+    the wrong channel. Make sure each channel's Studio link looks like
+    `https://studio.youtube.com/channel/UC…`.
+
+---
+
 ## 1.0.7 (16 December 2026)
 
 ### Bugs fixed

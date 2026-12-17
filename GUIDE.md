@@ -112,6 +112,28 @@ Good to know:
   its last successful check for a short grace period.
 - You can see your licence status at any time in **Settings > About**.
 
+### Plans
+
+Your licence comes with one of three plans. **Settings > Operator** shows yours under
+**Package**, with what it includes (and, on the Trial, the days left).
+
+| | Trial | Basic | Pro |
+|---|---|---|---|
+| YouTube channels | 1 | 1 | 2 |
+| Uploads a day per channel | 49 | 95 | 95 |
+| CPU, memory and parallel renders | Up to half of this computer | Up to half of this computer | All of it |
+| Multi-Shred | No | No | Yes |
+| Upload channels at the same time | No | No | Yes |
+
+- The **Trial** is free for one month. It includes everything Basic does except that each day
+  uploads stop at 49 videos. The licence server ends it after 30 days.
+- Locked options show a **Pro** badge and an **Upgrade** link to
+  [wizzrev.com/pricing](https://wizzrev.com/pricing/).
+- If you already have more channels switched on than your plan allows, nothing is deleted: the
+  first channel(s) in the list upload and the others are skipped until you upgrade or switch
+  channels.
+- Older VIP keys work as Pro.
+
 ---
 
 ## 4. First-time setup
