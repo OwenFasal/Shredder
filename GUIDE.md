@@ -115,7 +115,7 @@ Good to know:
 ### Plans
 
 Your licence comes with one of three plans. **Settings > Operator** shows yours under
-**Package**, with what it includes (and, on the Trial, the days left).
+**Plan**, with what it includes (and, on the Trial, the days left).
 
 | | Trial | Basic | Pro |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Open **Settings** to change how The Shredder works. The main sections are:
 
 | Section | What you can change |
 |---|---|
-| **Operator** | Your details, your licence and this computer. |
+| **Operator** | Your name (type it under **User Name** and click **Save**), your details, your licence and this computer. |
 | **AI** | The AI service (OpenAI, Groq or DeepSeek), the model and your API key. |
 | **Voice** | The voice used for voice-overs. |
 | **Video** | Video length, encoding, background music and intro. |
@@ -208,7 +208,7 @@ more videos at a time, with up to 2 on the Mac's video encoder (VideoToolbox) an
 on the CPU at the same time. Images are still collected one product at a time, because they use
 your one Chrome window. Big batches finish much faster, but your computer works a lot harder: fans,
 heat, memory and battery use all go up, so it is off by default and best used on a Mac that is
-plugged in. **Parallel renders** (1 to 10, or Auto) still sets how many videos are made at once.
+plugged in. **Parallel renders** (1 to 12, or Auto) still sets how many videos are made at once.
 
 ---
 

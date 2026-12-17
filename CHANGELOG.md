@@ -6,6 +6,33 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.0.9 (17 December 2026)
+
+### Bugs fixed
+- **Picking 10 parallel renders didn't stick.** In **Settings → Performance**, choosing 10
+  parallel renders still made 9 videos at a time on some Macs, because the number was lowered
+  to fit the CPU cores setting. The number you pick is now the number of videos made at once.
+  If your CPU cores setting is low, each video simply gets fewer cores. **Auto** still picks a
+  safe number for your computer, and the free trial and Basic still allow up to half of what's
+  recommended.
+- **The Plan row showed the old "VIP" name.** **Settings → Operator** showed the raw licence
+  package (for example "VIP") above your plan. The row is now called **Plan** and only shows
+  your plan (Trial, Basic or Pro) and what it includes. Licences from the earlier VIP plan are
+  still Pro. **Settings → About** and the **Setup** screen show the plan name too.
+
+### Improvements
+- **Up to 12 parallel renders.** **Settings → Performance → Parallel renders** now goes up to 12
+  (it was 10), and so does Auto with Multi-Shred on bigger computers. Pro only: the free trial
+  and Basic keep their limit.
+
+### New
+- **Change your user name.** **Settings → Operator → User Name** is now a text field: type your
+  name (up to 60 characters, accents welcome) and click **Save**. The new name shows everywhere
+  the app shows it. Your existing products stay yours in the database and keep being queued.
+  You can't change it while settings are locked.
+
+---
+
 ## 1.0.8 (16 December 2026)
 
 ### New
