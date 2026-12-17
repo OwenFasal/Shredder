@@ -6,6 +6,25 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.1.0 (17 December 2026)
+
+### New
+- **Upgrade button.** On the free trial or Basic, an **Upgrade** button sits at the bottom of
+  the sidebar (an icon when the sidebar is narrow) and in **Settings → Operator → Plan**. It
+  opens [wizzrev.com/pricing](https://wizzrev.com/pricing/) in your browser. Pro doesn't show it.
+- **Your plan in the sidebar.** Just above "Core connected" and the version, the sidebar now
+  shows your plan: **Trial Plan · 12 days left**, **Basic Plan** or **Pro Plan**. When the trial
+  is over it says **Trial ended**.
+
+### Changed
+- **The free trial lasts 30 days, then stops.** The trial now ends 30 days after the day you
+  signed up. After that, The Shredder doesn't make or upload videos (and scheduled runs don't
+  start) until you upgrade to Basic or Pro. The app still opens, so you can see your screens and
+  settings, and a message at the top says the trial has ended, with **Upgrade**, **Check again**
+  (after you've upgraded) and **Enter a key** buttons. Basic and Pro aren't affected.
+
+---
+
 ## 1.0.9 (17 December 2026)
 
 ### Bugs fixed

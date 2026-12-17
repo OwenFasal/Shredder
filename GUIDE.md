@@ -126,7 +126,10 @@ Your licence comes with one of three plans. **Settings > Operator** shows yours 
 | Upload channels at the same time | No | No | Yes |
 
 - The **Trial** is free for one month. It includes everything Basic does except that each day
-  uploads stop at 49 videos. The licence server ends it after 30 days.
+  uploads stop at 49 videos. It lasts 30 days from the day you signed up: the sidebar shows
+  **Trial Plan · N days left**, and when the 30 days are over The Shredder stops running work
+  (you can still open your screens and settings) until you click **Upgrade** and move to Basic
+  or Pro.
 - Locked options show a **Pro** badge and an **Upgrade** link to
   [wizzrev.com/pricing](https://wizzrev.com/pricing/).
 - If you already have more channels switched on than your plan allows, nothing is deleted: the
