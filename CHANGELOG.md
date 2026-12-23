@@ -6,6 +6,19 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.1.1 (23 December 2026)
+
+### Bugs fixed
+- **Shredding stopped with "The video overlay file is missing" on new installs.** Setup turns on
+  the video overlay and background music, but a new install has no files for them, so every
+  shred stopped before the video was made. Videos are now made without them until you choose
+  your own files in **Settings → Video**. If a file you chose goes missing, the app still
+  tells you.
+- **Chrome could fail to start when an old ChromeDriver was installed on the computer.** The
+  Shredder now gets the driver that matches your version of Chrome first.
+
+---
+
 ## 1.1.0 (17 December 2026)
 
 ### New
