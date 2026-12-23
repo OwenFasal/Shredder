@@ -6,6 +6,26 @@ The app updates itself: when a new version is out, it asks
 
 ---
 
+## 1.1.2 (23 December 2026)
+
+### New
+- **A ding when The Shredder needs you.** When a question pops up, such as an Amazon check, a
+  sign-in or an upload that needs your answer, the app now plays a short sound. It also rings
+  when a job or an upload fails. It works while the app is hidden. Turn it off in
+  **Settings → Appearance → Alert sound**.
+- **The log tells you when a step is stuck.** If a shred makes no progress for 60 seconds, the
+  log names the step and the product. Slow steps can still finish by themselves.
+
+### Bugs fixed
+- **Windows: shredding froze on Thumbnail.** The first thumbnail could wait forever, with no
+  error in the log. Thumbnails are now made normally.
+- **A very slow image download could hold up a shred.** It now stops after about 90 seconds and
+  the app tries again or uses the next image.
+- **Thumbnail problems now show the real reason in the log**, instead of only "No valid image
+  found".
+
+---
+
 ## 1.1.1 (23 December 2026)
 
 ### Bugs fixed
